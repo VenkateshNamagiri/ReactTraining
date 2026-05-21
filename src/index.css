@@ -1,0 +1,31 @@
+.light {
+  background-color: rgb(230, 167, 73);
+  color: #333;
+  padding: 40px;
+}
+
+.black {
+  background-color: #c50c0c;
+  color: aliceblue;
+  padding: 40px;
+}
+
+/* routing */
+.header {
+  width: 90vw;
+  background-color: rgb(10, 231, 231);
+  padding: 70px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.sub-header {
+  width: 100vw;
+  background-color: rgb(126, 124, 155);
+  padding: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
